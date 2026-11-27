@@ -1,0 +1,21 @@
+{
+  "name": "kedaipay-umkm-platform",
+  "version": "1.0.0",
+  "description": "KedaiPay – UMKM Digital Payment & Cafe Management Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "fintech",
+    "pos",
+    "umkm",
+    "cafe-management",
+    "indonesia",
+    "qris",
+    "kedaipay"
+  ],
+  "author": "KedaiPay Team",
+  "license": "MIT"
+}
